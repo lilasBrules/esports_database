@@ -217,7 +217,7 @@ CREATE TABLE tournaments_raw (
 );
 
 -- загрузка файла 
-LOAD DATA INFILE "C:\Users\user\Downloads\esports DATASET.txt"
+LOAD DATA INFILE "C:/Users/user/Downloads/esports DATASET.txt"
 INTO TABLE tournaments_raw
 FIELDS TERMINATED BY ';'
 LINES TERMINATED BY '\r\n'
