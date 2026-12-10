@@ -1,0 +1,24 @@
+tournament_id;tournament_name;start_date;end_date;prize_pool;format;location
+1;The International 2023;2023-10-12;2023-10-29;3380455,00;LAN;Seattle
+2;IEM Katowice 2024;2024-01-31;2024-02-11;1000000,00;LAN;Katowice
+3;BLAST Premier Spring Groups;2024-01-22;2024-01-28;190000,00;LAN;Copenhagen
+4;Riyadh Masters 2023;2023-07-19;2023-07-30;15000000,00;LAN;Riyadh
+5;PGL Major Copenhagen 2024;2024-03-17;2024-03-31;1250000,00;LAN;Copenhagen
+6;ESL Pro League Season 19;2024-04-23;2024-05-12;750000,00;LAN;Malta
+7;BetBoom Dacha Dubai 2024;2024-02-04;2024-02-16;1000000,00;LAN;Dubai
+8;DreamLeague Season 22;2024-02-25;2024-03-10;1000000,00;Online;Europe
+9;VCT 2024 Masters Madrid;2024-03-14;2024-03-24;500000,00;LAN;Madrid
+10;League of Legends Worlds 2023;2023-10-10;2023-11-19;2225000,00;LAN;Seoul
+11;IEM Katowice 2024;2024-01-31;2024-02-11;1000000,00;LAN;Katowice
+12;Apex Legends ALGS Split 1;2024-05-02;2024-05-05;1000000,00;;Los Angeles
+13;Six Invitational 2024;2024-02-13;2024-02-25;3000000,00;LAN;Sao Paulo
+14;ESL One Birmingham 2024;2024-04-22;2024-04-28;999999999999,99;LAN;Birmingham
+15;Blast Premier World Final;2023-12-13;2023-12-17;1000000,00;LAN;
+16;DreamLeague Season 22;2024-02-25;2024-03-10;1000000,00;Online;Europe
+17;Overwatch Champions Series;2024-05-31;2024-06-02;;LAN;Dallas
+18;IEM Dallas 2024;2024-05-27;2024-06-02;-50000,00;LAN;Dallas
+19;PUBG Global Championship;2023-11-18;2023-12-03;2000000,00;LAN;Bangkok
+20;Rocket League Major 1;2024-03-28;2024-03-31;255000,00;LAN;Copenhagen
+21;Gamers8 StarCraft II;2023-08-16;2023-08-20;400000,00;Hybrid;
+22;Mid-Season Invitational 2024;2024-05-01;2024-05-19;250000,00;LAN;Chengdu
+
